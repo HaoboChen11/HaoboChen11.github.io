@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Haobo Chen is a Ph.D. student at UC Santa Barbara, studying context representations, predictive geometry, and conditional generation with information-theoretic tools.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Haobo Chen · UC Santa Barbara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=Source+Sans+3:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#about" aria-label="Haobo Chen, back to top">Haobo Chen</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#education">Education</a>
+        <a href="#research">Selected Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#service">Service</a>
+        <a class="nav-cv" href="assets/haobo-chen-cv.pdf" target="_blank" rel="noopener">CV <span class="file-type">PDF</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-width" id="about" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name">Haobo Chen <span lang="zh-Hans">陈浩博</span></h1>
+        <p class="affiliation">Computer Science · UC Santa Barbara</p>
+        <p>I am a Ph.D. student at <a href="https://www.ucsb.edu/" target="_blank" rel="noopener">UC Santa Barbara</a>, advised by <a class="advisor-link" href="https://buyuheng.github.io/" target="_blank" rel="noopener">Prof. Yuheng Bu</a>.</p>
+        <p>I use information theory and experiments to study alignment in conditional generative models. In large language models, I study how to distill representations of context–question pairs for reuse across decoding steps and how post-training changes the geometry of next-token predictions. In text-to-image diffusion, I develop adaptive guidance schedules to balance prompt alignment and image quality.</p>
+        <p class="earlier-work">In earlier work, I used information theory to study generalization and fairness in machine learning. I am also interested in extending my work on context representations to other model families, such as vision-language and vision-language-action models.</p>
+        <div class="profile-links" aria-label="Contact and profiles">
+          <a href="mailto:haobo@ucsb.edu">Email</a>
+          <a href="https://scholar.google.com/citations?user=wTWCl20AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/HaoboChen11" target="_blank" rel="noopener">GitHub</a>
+          <a class="cv-link" href="assets/haobo-chen-cv.pdf" target="_blank" rel="noopener">Curriculum vitae <span class="file-type">PDF</span></a>
+        </div>
+      </div>
+      <div class="portrait-panel" role="img" aria-label="HC, a typographic name marker for Haobo Chen">
+        <span class="portrait-initials" aria-hidden="true">HC</span>
+        <span class="portrait-name" lang="zh-Hans" aria-hidden="true">陈浩博</span>
+      </div>
+    </section>
+
+    <section class="page-width education-section" id="education" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title">Education</h2><span aria-hidden="true"></span></div>
+      <ul class="education-list">
+        <li>
+          <h3>UC Santa Barbara</h3>
+          <p>Ph.D. in Computer Science<br>Advisor: <a class="advisor-link" href="https://buyuheng.github.io/" target="_blank" rel="noopener">Prof. Yuheng Bu</a></p>
+          <span>2023–present</span>
+        </li>
+        <li>
+          <h3>University of Florida</h3>
+          <p>M.S. in Electrical and Computer Engineering</p>
+          <span>2021–2023</span>
+        </li>
+        <li>
+          <h3>Shandong University</h3>
+          <p>B.Eng. in Measurement and Control Technology and Instrument</p>
+          <span>2015–2019</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="page-width selected-section" id="research" aria-labelledby="selected-title">
+      <div class="section-heading"><h2 id="selected-title">Selected Research</h2><span aria-hidden="true"></span></div>
+      <article class="work-row" id="low-rank">
+        <a class="work-visual paper-visual" href="assets/predictive-geometry.png" target="_blank" rel="noopener" aria-label="View the predictive geometry figure at full size">
+          <img src="assets/predictive-geometry.png" alt="Canonical predictive geometry and concentration of the LLM predictive spectrum, from our manuscript." width="891" height="494" loading="lazy">
+        </a>
+        <div class="work-copy">
+          <p class="work-meta">Predictive geometry · Under review at ICLR 2027</p>
+          <h3>The Low-Rank Canonical Geometry of LLMs</h3>
+          <p class="authors">Firas Laakom, <strong>Haobo Chen</strong>, Yuheng Bu, Jürgen Schmidhuber</p>
+          <p>A spectral view of how next-token distributions vary with context. In our experiments, fine-tuning changes predictions while largely preserving the dominant canonical token subspace.</p>
+          <div class="paper-links"><a href="assets/predictive-geometry.png" target="_blank" rel="noopener">View figure</a></div>
+        </div>
+      </article>
+
+      <article class="work-row">
+        <a class="work-visual paper-visual" href="https://arxiv.org/abs/2606.24025" target="_blank" rel="noopener" aria-label="Read Information-Theoretic Classifier-Free Guidance with Adaptive Schedule Optimization">
+          <img src="assets/adaptive-guidance.png" alt="Consistency versus FID results and generated image comparisons from our adaptive guidance paper." width="901" height="412" loading="lazy">
+        </a>
+        <div class="work-copy">
+          <p class="work-meta">Diffusion sampling · Under review at ICLR 2027</p>
+          <h3><a href="https://arxiv.org/abs/2606.24025" target="_blank" rel="noopener">Information-Theoretic Classifier-Free Guidance with Adaptive Schedule Optimization</a></h3>
+          <p class="authors"><strong>Haobo Chen</strong>, Xiangxiang Xu, Yuheng Bu</p>
+          <p>Learning guidance schedules through an information-theoretic objective, with improved text-alignment–FID trade-offs on SD 1.5 and SDXL.</p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2606.24025" target="_blank" rel="noopener">Paper</a></div>
+        </div>
+      </article>
+
+      <article class="work-row">
+        <a class="work-visual paper-visual gibbs-figure" href="https://proceedings.mlr.press/v238/chen24g.html" target="_blank" rel="noopener" aria-label="Read Gibbs-Based Information Criteria and the Over-Parameterized Regime">
+          <img src="https://arxiv.org/html/2306.05583v2/pictures/MSE.png" alt="Training and test error as the number of random features increases." loading="lazy" referrerpolicy="no-referrer">
+          <img src="https://arxiv.org/html/2306.05583v2/pictures/BIC_AIC.png" alt="Classical and Gibbs-based information criteria at different model sizes." loading="lazy" referrerpolicy="no-referrer">
+        </a>
+        <div class="work-copy">
+          <p class="work-meta">Model selection · AISTATS 2024</p>
+          <h3><a href="https://proceedings.mlr.press/v238/chen24g.html" target="_blank" rel="noopener">Gibbs-Based Information Criteria and the Over-Parameterized Regime</a></h3>
+          <p class="authors"><strong>Haobo Chen</strong>, Gregory W. Wornell, Yuheng Bu</p>
+          <p>Information-theoretic formulations of AIC and BIC for Gibbs learning, extending model selection to over-parameterized random feature models and revealing a mismatch between marginal likelihood and test risk.</p>
+          <div class="paper-links"><a href="https://proceedings.mlr.press/v238/chen24g.html" target="_blank" rel="noopener">Paper</a><a href="https://github.com/HaoboChen11/Gibbs-Based-Information-Criteria-and-the-Over-Parameterized-Regime" target="_blank" rel="noopener">Code</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="page-width publications-section" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><h2 id="publications-title">Publications</h2><span aria-hidden="true"></span><a class="section-link" href="https://scholar.google.com/citations?user=wTWCl20AAAAJ" target="_blank" rel="noopener">Google Scholar</a></div>
+      <ol class="publication-list">
+        <li>
+          <h3><a href="#low-rank">The Low-Rank Canonical Geometry of LLMs</a></h3>
+          <p>Firas Laakom, <strong>Haobo Chen</strong>, Yuheng Bu, Jürgen Schmidhuber</p>
+          <p class="venue">Under review at ICLR 2027</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2606.24025" target="_blank" rel="noopener">Information-Theoretic Classifier-Free Guidance with Adaptive Schedule Optimization</a></h3>
+          <p><strong>Haobo Chen</strong>, Xiangxiang Xu, Yuheng Bu</p>
+          <p class="venue">Under review at ICLR 2027 · Preprint, 2026</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2604.27039" target="_blank" rel="noopener">Length Value Model: Scalable Value Pretraining for Token-Level Length Modeling</a></h3>
+          <p>Zhen Zhang, Changyi Yang, Zijie Xia, Zhen Yang, Chengzhi Liu, Zhaotiao Weng, Yepeng Liu, <strong>Haobo Chen</strong>, Jin Pan, Chenyang Zhao, Yuheng Bu, Alkesh Patel, Zhe Gan, Xin Eric Wang</p>
+          <p class="venue">Conference on Language Modeling (COLM), 2026</p>
+          <div class="paper-links"><a href="https://length-value-model.github.io/" target="_blank" rel="noopener">Project</a><a href="https://github.com/UCSB-AI/Length-Value-Model" target="_blank" rel="noopener">Code</a></div>
+        </li>
+        <li>
+          <h3><a href="https://proceedings.mlr.press/v267/laakom25a.html" target="_blank" rel="noopener">Fairness Overfitting in Machine Learning: An Information-Theoretic Perspective</a></h3>
+          <p>Firas Laakom, <strong>Haobo Chen</strong>, Jürgen Schmidhuber, Yuheng Bu</p>
+          <p class="venue">International Conference on Machine Learning (ICML), 2025</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2407.13436" target="_blank" rel="noopener">An Algorithm for Computing the Capacity of Symmetrized KL Information for Discrete Channels</a></h3>
+          <p><strong>Haobo Chen</strong>, Gholamali Aminian, Yuheng Bu</p>
+          <p class="venue">Allerton Conference on Communication, Control, and Computing, 2024</p>
+        </li>
+        <li>
+          <h3><a href="https://proceedings.mlr.press/v238/chen24g.html" target="_blank" rel="noopener">Gibbs-Based Information Criteria and the Over-Parameterized Regime</a></h3>
+          <p><strong>Haobo Chen</strong>, Gregory W. Wornell, Yuheng Bu</p>
+          <p class="venue">International Conference on Artificial Intelligence and Statistics (AISTATS), 2024</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="page-width" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2><span aria-hidden="true"></span></div>
+      <div class="background-grid">
+        <div class="background-entry">
+          <div class="entry-heading"><h3>Agentic retrieval</h3><span>Summer 2026</span></div>
+          <p><a href="https://github.com/tao3k/" target="_blank" rel="noopener">TAO3K</a> · Project experience</p>
+          <p>Embedding-based semantic retrieval and context extraction for documents and code in agentic AI systems.</p>
+        </div>
+        <div class="background-entry">
+          <div class="entry-heading"><h3>Teaching assistant</h3><span>Fall 2023</span></div>
+          <p>University of Florida<br>Information-Theoretic Methods in Machine Learning</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-width background-grid final-grid" id="service">
+      <section aria-labelledby="service-title">
+        <div class="section-heading"><h2 id="service-title">Academic service</h2><span aria-hidden="true"></span></div>
+        <p><strong>Conference reviewer</strong><br>NeurIPS 2026 · ICLR 2026</p>
+      </section>
+      <section aria-labelledby="honors-title">
+        <div class="section-heading"><h2 id="honors-title">Honors</h2><span aria-hidden="true"></span></div>
+        <p><strong>National First Prize</strong> (15/600)<br>13th National College Students Intelligent Car Competition, 2018</p>
+      </section>
+    </div>
+  </main>
+  <footer class="page-width site-footer"><p>© 2026 Haobo Chen</p><a href="mailto:haobo@ucsb.edu">haobo@ucsb.edu</a><a href="#about">Back to top</a></footer>
+</body>
+</html>
